@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频选题拆解"
+  short_description: "用固定四阶段SOP拆解痛点又深又广的高价值视频主题"
+  default_prompt: "Use $video-topic-analysis to 严格按选题、素材、主题层次和Sub观点四阶段SOP分析这个视频选题；每阶段使用固定模板并等待确认。"
